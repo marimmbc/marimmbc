@@ -1,53 +1,41 @@
-### Mariana Correia · Mari
+# Olá 👋, sou Mariana Correia
 
-Estudante de **Ciência da Computação** na **Cesar School**
+🎓 Estudante de **Ciência da Computação** na **Cesar School**
 
+🧩 **Pontos fortes:** organização, comunicação, flexibilidade, comprometimento, autonomia e iniciativa
 
-<a href="mailto:mariana.correia.bc@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://www.linkedin.com/in/marimbc/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+📫 **Contato:** [mariana.correia.bc@gmail.com](mailto:mariana.correia.bc@gmail.com)
 
-</div>
+## 💻 Tecnologias:
 
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
 
-🛠️ Habilidades
-<div align="center">
+## 🌐 Redes sociais:
 
-Linguagens: <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg)](https://www.linkedin.com/in/marimbc/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mariana.correia.bc@gmail.com)
 
-Front-end e Back-end: <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-
-Banco de dados e ferramentas: <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-
-</div>
-**Soft skills:** organização 🗂️ · comunicação 💬 · flexibilidade 🔄 · comprometimento 🎯 · autonomia 🧭 · iniciativa 🚀
-
----
-
-## 🚀 Projetos em destaque
+## 🚀 Projetos em destaque:
 
 | Projeto | O que é | Tecnologias |
 |:--|:--|:--|
 | [**DoaMais**](https://github.com/marimmbc/doamais) | Plataforma web para conectar quem tem itens sobrando a quem precisa. Projeto individual com login, sessões e modelagem de dados. | Python · Django · HTML · CSS · JS · SQLite |
-| [**SmartPark**](https://github.com/marimmbc/SmartPark) | Jogo em C que combina estruturas de dados (lista circular, fila e pilha) com IA para o comportamento dos NPCs. | C |
+| [**SmartPark**](https://github.com/marimmbc/SmartPark) | Jogo em C que combina estruturas de dados (lista circular, fila e pilha) com IA para o comportamento dos personagens. | C |
 | [**Jogo da Velha**](https://github.com/marimmbc/Projeto-Jogo-da-Velha) | Jogo da velha em C, desenvolvido como projeto de disciplina. | C |
 
----
-
-## 📊 Meu GitHub
+## 📊 Estatísticas do GitHub:
 
 <div align="center">
 
-<img height="180" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=marimmbc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" alt="Linguagens" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marimmbc&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=marimmbc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" />
+<img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marimmbc&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
 
-<img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=marimmbc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
+<img alt="Sequência de contribuições" src="https://streak-stats.demolab.com/?user=marimmbc&theme=tokyonight&hide_border=true&locale=pt_BR" />
 
 </div>
 
+---
 
 <div align="center">
 
-Obrigada por passar por aqui! 💜
-Se quiser trocar uma ideia ou bater um papo sobre tecnologia, me chama no [LinkedIn](https://www.linkedin.com/in/marimbc/) 🤝
 
 </div>
