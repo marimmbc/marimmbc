@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F78C6C&center=true&vCenter=true&width=640&lines=Oi%2C+eu+sou+a+Mari+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%F0%9F%8E%93;Curiosa+por+IA+aplicada+%C3%A0+sa%C3%BAde+%F0%9F%A9%BA;Gosto+de+c%C3%B3digo+limpo+e+jogos+%F0%9F%8E%AE" alt="Typing SVG" />
-
 ### Mariana Correia · Mari
 
 Estudante de **Ciência da Computação** na **Cesar School**
